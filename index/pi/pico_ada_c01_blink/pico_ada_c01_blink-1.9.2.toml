@@ -44,6 +44,7 @@ validation.compile_checks	= "Warnings"
 validation.contracts		= "Yes"
 validation.runtime_checks	= "Everything"
 
+<<<<<<< HEAD
 # There is an issue in arm-eabi preventing preventing windows from building.
 # See https://github.com/alire-project/GNAT-FSF-builds/issues/116
 # Deactivating windows builds for now.
@@ -60,6 +61,14 @@ rp2040_hal			= "^2.7"
 
 [configuration.values]
 pico_xbsp.Event_Log_Output		= "none"
+=======
+[[depends-on]]
+pico_bsp			= "^2.2"
+pico_xbsp			= "^1.9"
+
+[configuration.values]
+pico_xbsp.Event_Log_Output		= "uart"
+>>>>>>> release/pico_ada_c01_blink-1.9.2
 
 # vim: set textwidth=120 nowrap tabstop=8 shiftwidth=4 softtabstop=4 noexpandtab :
 # vim: set filetype=toml fileencoding=utf-8 fileformat=unix foldmethod=diff :
