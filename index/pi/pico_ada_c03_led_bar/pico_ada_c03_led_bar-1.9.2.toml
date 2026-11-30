@@ -46,6 +46,7 @@ validation.compile_checks	= "Warnings"
 validation.contracts		= "Yes"
 validation.runtime_checks	= "Everything"
 
+<<<<<<< HEAD
 # There is an issue in arm-eabi preventing preventing windows from building.
 # See https://github.com/alire-project/GNAT-FSF-builds/issues/116
 # Deactivating windows builds for now.
@@ -53,6 +54,8 @@ validation.runtime_checks	= "Everything"
 windows = false
 '...'   = true
 
+=======
+>>>>>>> release/pico_ada_c03_led_bar-1.9.2
 [[depends-on]]
 rp2040_hal			= "^2.7.1"
 pico_bsp			= "^2.2"
